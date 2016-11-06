@@ -4,11 +4,11 @@
 * URL: /categories
 * Response: JSON array
     
-     [ 
+     `[ 
         {
             "id": string,
             "name": string,
         },
         ...
-     ]
+     ]`
 
