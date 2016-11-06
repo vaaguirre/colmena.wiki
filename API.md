@@ -5,8 +5,9 @@ Definicion del API de colmena. Mostrar un ejemplo del JSON retornado.
 ## Categories
 
 ### Todas las categorías
-* URL: `/categories`
+* URL: `/api/category`
 * Response: JSON array
+* Verbo: Get
     
 ```
 [ 
@@ -18,8 +19,53 @@ Definicion del API de colmena. Mostrar un ejemplo del JSON retornado.
 ]
 ```
 
+### Ejemplo de respuesta:
+
+```
+[
+  {
+    "_id": "581e81332270e47be32bb4b1",
+    "name": "Cerrajería"
+  },
+  {
+    "_id": "581e81cd2270e47be32bb4b2",
+    "name": "Fontanería"
+  },
+  {
+    "_id": "581e82642270e47be32bb4b3",
+    "name": "Mecánica"
+  },
+  {
+    "_id": "581e82822270e47be32bb4b4",
+    "name": "Electricista"
+  }
+]
+```
+
 ### Una categoría
-* URL: `/categories/:id`
+* URL: `/api/category/:id`
+* Verbo: Get
+* Response: JSON object
+    
+```
+{
+    "id": string,
+    "name": string,
+    "__v": int
+}
+```
+
+### Ejemplo de respuesta:
+
+```
+{
+  "_id": "581e81332270e47be32bb4b1",
+  "name": "Cerrajería",
+  "__v": 0
+}
+```
+### Búsqueda de prestadores de servicio una categoría
+* URL: `/search/:id`
 * Verbo: Get
 * Response: JSON array
     
