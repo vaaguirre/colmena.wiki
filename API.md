@@ -30,8 +30,9 @@ Definicion del API de colmena. Mostrar un ejemplo del JSON retornado.
 }
 ```
 
-Ejemplo de respuesta:
+### Ejemplo de respuesta:
 
+```
 [
   {
     "_id": "581e9be7070bcd11a3cbb66a",
@@ -46,3 +47,4 @@ Ejemplo de respuesta:
     "skills": []
   }
 ]
+```
