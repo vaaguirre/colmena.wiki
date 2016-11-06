@@ -5,7 +5,7 @@ Definicion del API de colmena. Mostrar un ejemplo del JSON retornado.
 ## Categories
 
 ### Todas las categorías
-* URL: /categories
+* URL: `/categories`
 * Response: JSON array
     
 ```
@@ -19,7 +19,7 @@ Definicion del API de colmena. Mostrar un ejemplo del JSON retornado.
 ```
 
 ### Una categoría
-* URL: /categories/:id
+* URL: `/categories/:id`
 * Response: JSON object
     
 ```
