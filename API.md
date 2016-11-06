@@ -20,7 +20,8 @@ Definicion del API de colmena. Mostrar un ejemplo del JSON retornado.
 
 ### Una categoría
 * URL: `/categories/:id`
-* Response: JSON object
+* Verbo: Get
+* Response: JSON array
     
 ```
 {
@@ -28,3 +29,20 @@ Definicion del API de colmena. Mostrar un ejemplo del JSON retornado.
     "name": string,
 }
 ```
+
+Ejemplo de respuesta:
+
+[
+  {
+    "_id": "581e9be7070bcd11a3cbb66a",
+    "contact": "Call me at 22334455",
+    "username": "elReyFulano",
+    "name": "Fulano de Tal",
+    "__v": 0,
+    "active": false,
+    "categories": [
+      "581e81cd2270e47be32bb4b2"
+    ],
+    "skills": []
+  }
+]
