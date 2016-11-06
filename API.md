@@ -26,7 +26,13 @@ Definicion del API de colmena. Mostrar un ejemplo del JSON retornado.
 ```
 {
     "id": string,
-    "name": string,
+    "contact": string,
+    "username" : string,
+    "name" : string,
+    "__v" : int,
+    "active" : boolean,
+    "categories" : array[string],
+    "skills" : array[string]
 }
 ```
 
