@@ -5,11 +5,11 @@
 * Response: JSON array
     
 ```
-    [ 
-        {
-            "id": string,
-            "name": string,
-        },
-        ...
-    ]
+[ 
+    {
+        "id": string,
+        "name": string,
+    },
+    ...
+]
 ```
