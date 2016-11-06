@@ -1,8 +1,8 @@
 # Definición del API
 
 ## Categories
-URL: /categories
-Response: JSON array
+* URL: /categories
+* Response: JSON array
     
     [ 
         {
